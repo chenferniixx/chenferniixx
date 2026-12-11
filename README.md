@@ -38,12 +38,14 @@
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=chenferniixx&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chenferniixx&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://img.shields.io/github/followers/chenferniixx?style=for-the-badge&logo=github&color=7C3AED" />
+  <img src="https://img.shields.io/github/stars/chenferniixx?affiliations=OWNER&style=for-the-badge&logo=github&color=7C3AED" />
+  <img src="https://komarev.com/ghpvc/?username=chenferniixx&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS" />
 </p>
+
 
 ---
 
